@@ -19,7 +19,7 @@ This project follows the sdd skill. Start it with `/skill:sdd <request>` in omp,
 ## Work journal
 
 - At the end of every step, the step **MUST** be recorded in `docs/journal/YYYY-MM-DD.md`.
-- Items written for every step: request or question, what was done, verification. A step that only commits or pushes writes the first two. Write the other items only when they have content.
+- Items written for every step: request or question, and what was done. A step that changed code or tests also records its verification. Write the other items only when they have content.
 - Project documents hold only conclusions. The process goes into the journal.
 
 ## Documents
@@ -45,7 +45,7 @@ Korean:
 ## 작업 저널
 
 - 모든 스텝이 끝나면 그 스텝을 `docs/journal/YYYY-MM-DD.md`에 **반드시 기록해야 한다**.
-- 스텝마다 쓰는 항목: 요청 또는 질문, 한 일, 검증. 커밋이나 푸시만 하는 스텝은 앞의 두 가지를 쓴다. 다른 항목은 내용이 있을 때만 쓴다.
+- 스텝마다 쓰는 항목: 요청 또는 질문, 한 일. 코드나 테스트를 바꾼 스텝은 검증도 쓴다. 다른 항목은 내용이 있을 때만 쓴다.
 - 프로젝트 문서에는 결론만 둔다. 과정은 저널에 쓴다.
 
 ## 문서

@@ -27,7 +27,6 @@ This is the only language rule of the skill. Other files point here.
 | skip | 생략 |
 | n/a | 해당 없음 |
 | existing | 기존 |
-| no check: documents only | 확인 안 함: 문서만 |
 | Existing behaviour this slice changes | 이 슬라이스가 바꾸는 기존 동작 |
 | Confirmed assumptions | 확인된 가정 |
 | Accepted limits | 받아들인 한계 |
@@ -65,7 +64,7 @@ This is the only language rule of the skill. Other files point here.
 
 ## Status line
 
-- It is the first item of a document, on one line that starts with `- Status:` (Korean `- 상태:`). Indented continuation lines belong to it. There is one status line per document; say on it which parts the user decided and which the AI proposed. Each `Revised` note goes on its own indented line under it.
+- It is the first item of a document, on one line that starts with `- Status:` (Korean `- 상태:`). Indented continuation lines belong to it. There is one status line per document; say on it which parts the user decided and which the AI proposed. A change made after approval adds a `Revised` note on its own indented line under it; a draft gets none.
 - A brainstorming document has a status line too.
 
 | Case | English | Korean |

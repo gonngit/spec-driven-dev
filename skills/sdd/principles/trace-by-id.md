@@ -14,7 +14,7 @@ Give IDs to requirements and rules. Link source → spec → domain → plan →
 - Only test files are read (`test_*`, `*_test.*`, `*.test.*`, `*.spec.*`, `*_spec.*`; `*Test.*`, `*Tests.*`, `*Spec.*` only inside a test folder), in `tests`, `test` and `src/test`, or in the whole project when none of those exists; add `--tests <folder>` (repeatable) to name the folders. Run from the project root: the folder that holds `docs/`.
 - The ID in a test's name is the ID of the sentence that the test's input breaks. Pin tests keep `pin_`. Other tests that carry no ID (a skeleton) are named `task<N>_` (`test_task<N>_` in Python); so is a whole-result test that breaks several rules, and each rule still needs its own test. ADR rules need tests only when the plan that mentions them has the "All N ADR rules" end condition.
 - Do not renumber IDs. Append new items at the end. An ID's meaning never changes in place: mark the old row `REPLACED` or `REMOVED` (`references/doc-style.md`). `trace` fails while a test still names a REPLACED or REMOVED ID; plan references to them are allowed.
-- After changing a document, run `scripts/sdd-check.py trace` (with `--no-tests` while no test exists yet). While a plan is half built, `trace --plan NN --upto K` checks only tasks 1..K.
+- After changing a spec, domain, ADR or plan document, run `scripts/sdd-check.py trace` (with `--no-tests` while no test exists yet). While a plan is half built, `trace --plan NN --upto K` checks only tasks 1..K.
 
 **Stop:** Do not implement a requirement that has no ID. Create the ID in the document first.
 

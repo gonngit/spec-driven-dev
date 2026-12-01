@@ -29,12 +29,12 @@ One phase per playbook. Commit, push and merge steps keep the current phase.
 - One step per playbook run. Quote the request in each step.
 - A request that names several plan tasks is approval to run them one after another: one step per task, each with its own Wrap-up and Verification table. Stop after the last task.
 - A request that bundles a commit and a task gives a commit step and a task step.
-- A reply that only answers the AI's question (kickoff discussion) is a short step: Answer (user), Done and, when there is one, Decision. Its Verification is "no check: documents only" (Korean `확인 안 함: 문서만`).
+- In a kickoff discussion an answer is not a step. One step covers one topic, or the whole setup. It holds **Question (AI)** and **Answer (user)** as numbered lists, one line per question, then a one-line **Done** (the document updated) and **Decision**. A side question the user asked is one more line.
 - A request that resumes a step that was cut off is a new step. Its Observations name the step that was cut off and where.
 
 ## Items of a step
 
-Write **Request** (or **Question (AI)** / **Question (user)**; in a short step **Answer (user)**), **Done** and **Verification** for every step except commit, push and merge steps (below). Write the other items only when they have content. Keep the order below. Several questions and answers in one step are numbered lists. `journal` checks that each new step holds **Done**, but it looks at the change set as a whole, not at each uncommitted step.
+Write **Request** (or **Question (AI)** / **Question (user)**; in a kickoff topic step **Question (AI)** and **Answer (user)**) and **Done** for every step. A step that changed code or tests also writes **Verification**. Write Verification elsewhere, and the other items, only when they have content. Keep the order below. Several questions and answers in one step are numbered lists. `journal` checks that each new step holds **Done**, but it looks at the change set as a whole, not at each uncommitted step.
 
 | Item | Korean name | Content |
 |---|---|---|
@@ -58,7 +58,7 @@ Write **Request** (or **Question (AI)** / **Question (user)**; in a short step *
 
 ## Done
 
-- Name each playbook step by number: done, `skip: <reason>`, or `n/a: <why the condition is false>`. Korean: `생략: <이유>`, `해당 없음: <이유>`. A step the user waived is `skip: <reason> (user asked)`.
+- Name each playbook step by number: done, `skip: <reason>`, or `n/a: <why the condition is false>`. Korean: `생략: <이유>`, `해당 없음: <이유>`. A step the user waived is `skip: <reason> (user asked)`. In a kickoff, only the step that ends it names them.
 - Write only actions that left output.
 - Test count: the number the test runner reports, before → after.
 
