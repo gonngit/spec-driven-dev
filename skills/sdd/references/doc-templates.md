@@ -21,7 +21,7 @@ Keep documents brief. Most of a document is tables. One document answers one que
 - Once a branch has a branch stacked on it, the lower branch takes no new steps. Further work, including fixes the lower branch needs, goes on the top branch. With stacked branches, merge only the top branch: it carries the lower ones, in one merge step. If the lower branch is rejected, the stacked branch goes with it: ask the user.
 - A small addition or a fix made after the slice was merged gets its own branch `slice/NN-<name>-<addition>`. It ends when it is merged.
 - With no remote, merge locally into the default branch.
-- Worktrees are allowed. Put them outside the project folder.
+- Worktrees: `SKILL.md`, Autonomy.
 - A domain document carries the number of the slice that first needed it. A later slice adds to that document for a concept it already covers and creates a new document for a new concept.
 - A slice ends when its last plan task is recorded as verified.
 

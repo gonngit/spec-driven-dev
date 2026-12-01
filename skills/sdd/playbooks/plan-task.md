@@ -11,7 +11,7 @@ Work scientifically. Green is evidence only after you have seen red. Tests see o
 5. Inject defects one at a time as `principles/see-it-fail.md` says, at least for the tests that passed from the start and for "must not exist" rules. See each failure and restore.
 6. Run it the way it is really used. Also feed it inputs the tests do not have (`principles/real-surface.md`).
 7. Write the approved decisions into the documents. Propose adding the remaining work to a later task of the plan. At the end of a slice, carry open notes and decisions to the next slice's brainstorming or the pull request description.
-8. Run `scripts/sdd-check.py trace --plan NN --upto K` (K is this task's number; add `--tests <folder>` when tests are elsewhere); on the last task of the slice, run plain `trace`. If a spec, domain, ADR or plan document changed, run `keywords`. Every failure counts.
+8. Run `scripts/sdd-check.py trace --plan NN --upto K` (K is this task's number; add `--tests <folder>` when tests are elsewhere); on the last task of the slice, run plain `trace`. If a spec, domain or ADR document changed, run `keywords`. Every failure counts.
 9. Do the **Wrap-up** (`wrap-up.md`).
 
 **Report:** the "What to verify" table (item, method, verdict, evidence), the defect-injection table, the real results, the decisions the AI made and the rejected alternatives, rules not followed, review notes, remaining work.
