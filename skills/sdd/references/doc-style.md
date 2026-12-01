@@ -32,6 +32,8 @@ This is the only language rule of the skill. Other files point here.
 | Accepted limits | 받아들인 한계 |
 | Pin test | 고정 테스트 |
 | Replaced by ID | 대체하는 ID |
+| one slice at a time | 슬라이스 하나씩 |
+| design first | 설계 먼저 |
 | Report: Goal / Playbook / What changed | 목표 / 플레이북 / 바뀐 것 |
 | Report: Verification / Principles applied | 검증 / 적용한 원칙 |
 | Report: Open / Candidate for the next step | 남은 것 / 다음 후보 |

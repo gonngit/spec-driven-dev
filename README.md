@@ -14,7 +14,7 @@ This started as a copy of **Toby Lee's tstack** ([tobyilee/trealworld › tstack
    - Kickoff is a discussion: the user speaks first, topics are settled one at a time.
    - Any change to an approved document stops for approval.
    - Existing code gets a map and flow documents first, through the bundled explanation skills in `skills/sdd/review/` (from [gonngit/explain-code](https://github.com/gonngit/explain-code)).
-   - Work is cut into slices, each with its own number and branch; small additions have their own route.
+   - Work is cut into slices, each with its own number and branch; small additions have their own route. The project kickoff asks the order of work: one slice at a time, or design every slice first and branch when a slice is built.
    - Ten test rules taken from the lessons in Toby Lee's project `CLAUDE.md`.
 4. **Decisions made after test runs.**
    - A changed requirement gets a new ID; the old row is marked `REPLACED` or `REMOVED`.

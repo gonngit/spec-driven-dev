@@ -18,4 +18,4 @@ Give IDs to requirements and rules. Link source → spec → domain → plan →
 
 **Stop:** Do not implement a requirement that has no ID. Create the ID in the document first.
 
-**Evidence:** At the end of a slice the output of plain `sdd-check.py trace` is a pass. A pass is necessary, not sufficient: each plan task must also be recorded as verified in the journal.
+**Evidence:** At the end of a slice the output of plain `sdd-check.py trace` is a pass; under `design first`, of `trace --plan NN --upto <last task>` until the last slice. A pass is necessary, not sufficient: each plan task must also be recorded as verified in the journal.
