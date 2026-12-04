@@ -2,6 +2,8 @@
 
 Agent skills for document-first, test-first development, for omp and Claude Code. Documents come first (brainstorming → spec → domain → ADR → plan), tests come before code, every step gets a journal entry, and the user sets the pace one step at a time.
 
+`sdd-lite` is the fast variant for prototypes: one round of questions, the same five documents in a thin form, the main flow only, and a real run. It asks about no edge cases; they go on a list that `sdd` picks up when the direction is settled.
+
 ## Where this comes from
 
 This started as a copy of **Toby Lee's tstack** ([tobyilee/trealworld › tstack](https://github.com/tobyilee/trealworld/tree/main/tstack), commit `68fc5e2`): the `t-mode` skill with its playbooks, principles and check script, `t-reflect`, and the `t-reviewer` agent.
@@ -39,6 +41,7 @@ This started as a copy of **Toby Lee's tstack** ([tobyilee/trealworld › tstack
 | Path | What |
 |---|---|
 | `skills/sdd/` | The skill: `SKILL.md` (index), `playbooks/`, `principles/`, `references/`, `scripts/sdd-check.py`, `review/` |
+| `skills/sdd-lite/` | Prototype-speed variant: one `SKILL.md`, no checker |
 | `skills/sdd-reflect/` | Turns repeated corrections into rules or checks |
 | `agents/sdd-reviewer.md` | Independent reviewer agent |
 | `tests/` | Tests for `sdd-check.py`: `python -m pytest tests` |
@@ -50,4 +53,4 @@ This started as a copy of **Toby Lee's tstack** ([tobyilee/trealworld › tstack
 | omp | `~/.omp/agent/skills/` | `~/.omp/agent/agents/` |
 | Claude Code | `~/.claude/skills/` | `~/.claude/agents/` |
 
-Copy `skills/sdd` and `skills/sdd-reflect` into the skills folder, and `agents/sdd-reviewer.md` into the agents folder.
+Copy `skills/sdd`, `skills/sdd-lite` and `skills/sdd-reflect` into the skills folder, and `agents/sdd-reviewer.md` into the agents folder.
