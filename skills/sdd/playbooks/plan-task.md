@@ -1,6 +1,6 @@
 ### Plan task
 
-**You own one task of the plan. Its "What to verify" is the end condition.** Do not start a task the request did not name. A request that names several tasks runs this playbook once per task, each with its own Wrap-up; stop after the last. Under `design first` (`references/doc-templates.md`), a slice's first task starts with the branch question: propose `slice/NN-<name>` from the default branch, ask for the commit of uncommitted design documents on the default branch in the same question, and end the step on it.
+**You own one task of the plan. Its "What to verify" is the end condition.** Do not start a task the request did not name. A request that names several tasks runs this playbook once per task, each with its own Wrap-up; stop after the last. Under `design first` (`references/doc-templates.md`), a slice's first task starts with the branch question: propose `slice/NN-<name>` from the default branch, ask in the same question for the commit of what is uncommitted on the default branch (`kickoff.md` step 5), and end the step on it.
 
 Work scientifically. Green is evidence only after you have seen red. Tests see only the inputs someone thought of. If you find a defect outside the task, leave it as a review note. Fixing it is a **Fix**.
 
